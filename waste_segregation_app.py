@@ -22,6 +22,11 @@ import numpy as np
 import pandas as pd
 import os
 from tqdm import tqdm
+import streamlit as st
+from streamlit_jupyter import notebook
+
+# Replace with your notebook filename exactly
+notebook("waste_segregation.py")
 
 # Visualization
 import matplotlib.pyplot as plt
